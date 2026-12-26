@@ -11988,3 +11988,19 @@ Saving to: ‘data/weather/20261225_165453.json’
 
 Fri Dec 25 16:54:53 UTC 2026 [INFO]: Successfully downloaded 20261225_165453.json
 Fri Dec 25 16:54:53 UTC 2026 [INFO]: 20261225_165453.json is valid.
+
+--------------------------------------------------------------
+Sat Dec 26 15:57:02 UTC 2026 [INFO]: Fetching weather data from Met Eireann API endpoint
+--2026-12-26 15:57:02--  https://prodapi.metweb.ie/observations/athenry/today
+Resolving prodapi.metweb.ie (prodapi.metweb.ie)... 18.172.170.125, 18.172.170.129, 18.172.170.124, ...
+Connecting to prodapi.metweb.ie (prodapi.metweb.ie)|18.172.170.125|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 4998 (4.9K) [application/json]
+Saving to: ‘data/weather/20261226_155702.json’
+
+     0K ....                                                  100%  199M=0s
+
+2026-12-26 15:57:02 (199 MB/s) - ‘data/weather/20261226_155702.json’ saved [4998/4998]
+
+Sat Dec 26 15:57:02 UTC 2026 [INFO]: Successfully downloaded 20261226_155702.json
+Sat Dec 26 15:57:02 UTC 2026 [INFO]: 20261226_155702.json is valid.
